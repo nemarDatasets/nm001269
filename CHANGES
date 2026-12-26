@@ -1,3 +1,6 @@
+1.0.2	2026-12-26
+	- Link the paper’s Figshare collection to the EEG source, distinguish reference electrodes from EEG channels and clarify the physical task markers in README.md and events.json.
+
 1.0.1	2026-12-26
 	- Add the EEG conversion of Figshare 10.6084/m9.figshare.24485689.v1, event tables, participant groups and NeuralReport. Document coverage, ethics and the EDF scale caveat.
 

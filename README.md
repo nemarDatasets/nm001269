@@ -7,6 +7,8 @@ This EEG-only BIDS conversion includes raw EEG from 176 people, six patients wit
 - Dataset: EEGET-ALS Dataset, figshare version 1, https://springernature.figshare.com/articles/dataset/EEGET-ALS_Dataset/24485689/1 (DOI 10.6084/m9.figshare.24485689.v1), released under CC0.
 - Data descriptor: Le et al., 2024, Scientific Data, https://doi.org/10.1038/s41597-024-03501-y
 
+The paper cites the [Figshare collection](https://doi.org/10.6084/m9.figshare.c.6910027.v1). Its sole dataset is the versioned EEGET-ALS record above. This conversion covers the EEG component only.
+
 ## Participants and sessions
 
 The source uses pseudonymous labels for both groups. Session labels follow the source visit folders (`time1` to `time10`). Healthy individuals were recorded once in a laboratory. Five patients were visited ten times at home, and one patient was visited once. Every visit has nine recordings, one per scenario.
@@ -29,11 +31,11 @@ The source uses pseudonymous labels for both groups. Session labels follow the s
 
 In scenarios 1 to 7 participants imagined the movement with closed eyes, then performed it, three times in alternation, and finally typed the sentence. In scenarios 8 and 9 they imagined the demand three times and typed the sentence, with no movement step. Patients performed the movements to the extent they could.
 
-`events.tsv` holds the annotations stored in each EDF file with their original wording. The movement step is spelled `Think_Acting` in some files and `Thinking and Acting` in others; the paper calls it "Acting".
+`events.tsv` holds the annotations stored in each EDF file with their original wording. The paper calls the physical task “Acting” (task ii). The EDF labels `Think_Acting` and `Thinking and Acting` mark this phase. A marker identifies the scheduled phase and does not establish whether the participant could perform the movement.
 
 ## Recording
 
-EEG was recorded with an Emotiv EPOC Flex with saline sensors: 32 channels in the 10-10 system at 128 Hz. The paper places the reference behind the ear.
+EEG was recorded with an Emotiv EPOC Flex with saline sensors: 32 channels in the 10-10 system at 128 Hz. The paper describes two reference electrodes and places the reference behind the ear. The 32 EEG channels exclude the reference electrodes.
 
 The EDF headers give the channel unit as mV, and `channels.tsv` repeats that. The amplitudes appear unusually large for that unit. Check the scale before using absolute amplitudes.
 

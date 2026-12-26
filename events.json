@@ -12,8 +12,8 @@
     "Levels": {
       "Resting": "Rest between steps",
       "Thinking": "Imagination of the movement or demand (task i)",
-      "Think_Acting": "Physical movement step (task ii); spelling used in part of the files",
-      "Thinking and Acting": "Physical movement step (task ii); spelling used in part of the files",
+      "Think_Acting": "Scheduled physical task (task ii, Acting in the paper). Participants unable to move could refrain from performing it.",
+      "Thinking and Acting": "Scheduled physical task (task ii, Acting in the paper). Participants unable to move could refrain from performing it.",
       "Typing": "Typing the sentence with the eye-tracking keyboard (task iii)"
     }
   }
