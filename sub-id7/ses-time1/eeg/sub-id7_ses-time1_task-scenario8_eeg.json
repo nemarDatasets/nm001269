@@ -1,0 +1,19 @@
+{
+  "TaskName": "scenario8",
+  "TaskDescription": "Scenario 8 of 9, Desiring to drink water. Participants imagine the demand three times with closed eyes for 5 to 7 seconds each, with no physical task, then type the Vietnamese sentence \"Tôi muốn uống nước\" with an eye-tracking based on-screen keyboard. Rest intervals separate the steps.",
+  "Manufacturer": "Emotiv",
+  "ManufacturersModelName": "EPOC Flex",
+  "SamplingFrequency": 128,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "Two reference electrodes; reference placed behind the ear",
+  "EEGPlacementScheme": "10-10",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 181
+}

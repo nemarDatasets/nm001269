@@ -1,0 +1,19 @@
+{
+  "TaskName": "scenario4",
+  "TaskDescription": "Scenario 4 of 9, Lifting the right leg. Participants imagine the movement with closed eyes for 5 to 7 seconds, alternating three times with physically performing three consecutive movements with open eyes (to the extent possible for participants with ALS), then type the Vietnamese sentence \"Nâng chân phải\" with an eye-tracking based on-screen keyboard. Rest intervals separate the steps.",
+  "Manufacturer": "Emotiv",
+  "ManufacturersModelName": "EPOC Flex",
+  "SamplingFrequency": 128,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "Two reference electrodes; reference placed behind the ear",
+  "EEGPlacementScheme": "10-10",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 109
+}

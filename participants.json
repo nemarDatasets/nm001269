@@ -1,0 +1,12 @@
+{
+  "participant_id": {
+    "Description": "Unique participant label, the pseudonymous alias used by the source release"
+  },
+  "group": {
+    "Description": "Participant group",
+    "Levels": {
+      "als": "Patient with amyotrophic lateral sclerosis, recorded at home",
+      "healthy": "Healthy individual, recorded once in the laboratory"
+    }
+  }
+}

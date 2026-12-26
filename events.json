@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Event onset relative to the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration stored in the EDF annotation",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Annotation text exactly as stored in the EDF file",
+    "Levels": {
+      "Resting": "Rest between steps",
+      "Thinking": "Imagination of the movement or demand (task i)",
+      "Think_Acting": "Physical movement step (task ii); spelling used in part of the files",
+      "Thinking and Acting": "Physical movement step (task ii); spelling used in part of the files",
+      "Typing": "Typing the sentence with the eye-tracking keyboard (task iii)"
+    }
+  }
+}
