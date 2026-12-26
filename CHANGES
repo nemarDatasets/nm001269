@@ -1,2 +1,5 @@
-1.0.0 2026-12-26
-	- First BIDS version of the EEGET-ALS recordings, converted from figshare version 1.
+1.0.1	2026-12-26
+	- Add the EEG conversion of Figshare 10.6084/m9.figshare.24485689.v1, event tables, participant groups and NeuralReport. Document coverage, ethics and the EDF scale caveat.
+
+1.0.0	2026-12-11
+	- Initial BIDS release.

@@ -1,6 +1,6 @@
 # EEGET-ALS Dataset (Le et al., 2024)
 
-Raw EEG from 176 people, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded while they imagined and performed simple movements or demands and then typed the matching sentence with an eye-tracking keyboard. The dataset holds 1989 EDF recordings, 66.3 hours in total.
+This EEG-only BIDS conversion includes raw EEG from 176 people, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded while they imagined and performed simple movements or demands and then typed the matching sentence with an eye-tracking keyboard. The 1,989 EDF files cover 221 visits and contain 238,763 seconds (66.32 hours) of EEG.
 
 ## Source
 
@@ -9,9 +9,9 @@ Raw EEG from 176 people, six patients with amyotrophic lateral sclerosis (ALS) a
 
 ## Participants and sessions
 
-Subject labels are the aliases of the source release: `sub-ALS01` to `sub-ALS06` are the patients and `sub-id1` to `sub-id170` the healthy individuals. Session labels follow the source visit folders (`time1` to `time10`). Healthy individuals were recorded once in a laboratory. Five patients were visited ten times at home, and `sub-ALS06` once. Every visit has nine recordings, one per scenario.
+The source uses pseudonymous labels for both groups. Session labels follow the source visit folders (`time1` to `time10`). Healthy individuals were recorded once in a laboratory. Five patients were visited ten times at home, and one patient was visited once. Every visit has nine recordings, one per scenario.
 
-`participants.tsv` gives the group only. The source also lists age and sex, but these were not carried over: the listed age of some patients changes between visits by more than the study duration allows, and the listed ages of the healthy individuals (18 to 82) do not match the range in the paper (19 to 70).
+`participants.tsv` gives the group only. Age and sex were omitted because some reported ages vary inconsistently across visits and the age range in the source differs from the paper.
 
 ## Tasks
 
@@ -33,17 +33,19 @@ In scenarios 1 to 7 participants imagined the movement with closed eyes, then pe
 
 ## Recording
 
-EEG was recorded with an Emotiv EPOC Flex with saline sensors: 32 channels in the 10-10 system at 128 Hz.
+EEG was recorded with an Emotiv EPOC Flex with saline sensors: 32 channels in the 10-10 system at 128 Hz. The paper places the reference behind the ear.
 
-The EDF headers give the channel unit as mV, and `channels.tsv` repeats that. The stored amplitudes (median channel standard deviation about 70) are plausible for scalp EEG only in microvolts, so users should check the scale before using absolute values.
+The EDF headers give the channel unit as mV, and `channels.tsv` repeats that. The amplitudes appear unusually large for that unit. Check the scale before using absolute amplitudes.
 
-Eight recordings end before the scenario does, as in the source files: `sub-ALS03` visit 1 scenarios 1 (32 s), 2 (90 s), 3 (1 s) and 8 (11 s), `sub-id8` scenario 3 (4 s), `sub-id26` scenario 3 (27 s), `sub-id63` scenario 4 (22 s) and `sub-id170` scenario 4 (41 s). Their `events.tsv` files list only the annotations that start before the signal ends. The 1 s recording has none, so it has no `events.tsv`.
+Eight source recordings end before the last annotated phase. The 1,988 event tables retain 21,066 annotations and omit 48 whose onsets fall outside the recorded signals. The one-second recording has no in-range events and therefore has no event table.
 
 ## Conversion
 
-The EDF files are unchanged apart from the header: the recording field, start date and start time were replaced with neutral values. Samples, channel names, scaling and annotations are identical to the source.
+Each source EDF corresponds to one BIDS recording. Patient and recording fields contain placeholders, and the start date and time are neutral. The conversion preserved the samples, scaling and embedded phase annotations.
 
-The following source files are not included: 1989 eye-tracking tables (`ET.csv`), 1989 EEG timestamp lists (`EEGTimeStamp.txt`), the scenario, visit and recording-time JSON files, and one PDF describing the keyboard layout. They remain available from the source record.
+The conversion excludes 1,989 eye-tracking tables (`ET.csv`), 1,989 EEG timestamp lists (`EEGTimeStamp.txt`), 4,205 source JSON files and one PDF (`bb_determine.pdf`). They remain available from the source record.
+
+The NeuralReport in `derivatives/neuralreport/` summarizes recording metadata and timelines. It does not assess signal quality.
 
 ## Ethics
 
