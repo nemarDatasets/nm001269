@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Thanh Ha Le": {
+      "orcid": "0000-0002-7288-0444"
+    },
+    "Thi Duyen Ngo": {
+      "orcid": "0000-0002-1557-9153"
+    },
+    "Ba Hung Nguyen": {
+      "orcid": "0009-0009-9182-8025"
+    },
+    "Hai Dang Kieu": {},
+    "Minh Hoa Nguyen": {},
+    "The Hoang Anh Nguyen": {},
+    "Van Mao Can": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24485689.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03501-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001269",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001269",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEGET-ALS Dataset (Le et al., 2024)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.12 GB (1253 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains raw EEG recorded from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. Participants imagined and performed simple movements or expressed demands, then typed the matching sentence with an eye-tracking keyboard. It comprises 1,989 EDF recordings across 221 visits (about 66 hours of EEG) in nine scenarios, supporting research on brain-computer interfaces and assistive communication for ALS.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors (32 channels, 10-10 system, 128 Hz). Healthy participants were recorded once in a laboratory; patients were visited at home up to ten times. In each of nine scenarios participants imagined (and in scenarios 1-7 performed) a movement or demand three times, then typed the matching sentence with an eye-tracking keyboard. Phase annotations are stored in the EDF files and converted to events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Amyotrophic Lateral Sclerosis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "spelling system"
+    }
+  ],
+  "source_hash": "b13028a6aebc9b17755a526cd38ce9379130670057c5015aeff9c957c575d836"
+}
