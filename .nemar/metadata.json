@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEGET-ALS Dataset (Le et al., 2024)",
+  "description": "This dataset provides raw EEG recorded from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. Participants imagined and performed simple movements or communication demands, then typed the matching sentence on an eye-tracking keyboard. It comprises 1,989 EDF recordings across 221 visits (about 66 hours), with nine task scenarios per visit. It is the EEG-only BIDS conversion of the EEGET-ALS source dataset.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors (32 channels, 10-10 system, 128 Hz). Healthy participants were recorded once in a laboratory. Five patients were visited ten times at home and one patient once. In scenarios 1-7 participants imagined a movement with closed eyes and then performed it, three times in alternation, before typing the sentence. In scenarios 8-9 they imagined a demand three times and typed the sentence.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Thanh Ha Le": {
       "orcid": "0000-0002-7288-0444"
@@ -16,48 +21,6 @@
     "The Hoang Anh Nguyen": {},
     "Van Mao Can": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.24485689.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41597-024-03501-y",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001269",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001269",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "EEGET-ALS Dataset (Le et al., 2024)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "1.12 GB (1253 files)"
-  ],
-  "formats": [
-    ".edf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "This dataset contains raw EEG recorded from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. Participants imagined and performed simple movements or expressed demands, then typed the matching sentence with an eye-tracking keyboard. It comprises 1,989 EDF recordings across 221 visits (about 66 hours of EEG) in nine scenarios, supporting research on brain-computer interfaces and assistive communication for ALS.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors (32 channels, 10-10 system, 128 Hz). Healthy participants were recorded once in a laboratory; patients were visited at home up to ten times. In each of nine scenarios participants imagined (and in scenarios 1-7 performed) a movement or demand three times, then typed the matching sentence with an eye-tracking keyboard. Phase annotations are stored in the EDF files and converted to events.tsv.",
   "keywords": [
     {
       "term": "EEG"
@@ -80,5 +43,47 @@
       "term": "spelling system"
     }
   ],
-  "source_hash": "b13028a6aebc9b17755a526cd38ce9379130670057c5015aeff9c957c575d836"
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24485689.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03501-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001269",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001269",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.6910027.v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.12 GB (1253 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "source_hash": "78b0fd44defddc8bcbe7c997e605418a4ba68d23c4496a3d234c8b551133092c"
 }
