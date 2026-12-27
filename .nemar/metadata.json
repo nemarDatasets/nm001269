@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGET-ALS Dataset (Le et al., 2024)",
-  "description": "A raw EEG dataset from 176 participants, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded with a 32-channel Emotiv EPOC Flex at 128 Hz. Participants imagined and performed simple movements or expressed demands, then typed the matching sentence using an eye-tracking keyboard across nine scenarios. The BIDS conversion includes 1,989 EDF recordings over 221 visits (about 66 hours) with event annotations, and covers the EEG component only.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors (32 channels, 10-10 system, 128 Hz). In scenarios 1-7 participants imagined a movement with closed eyes, then performed it, three times in alternation, and finally typed the sentence with an eye-tracking keyboard. In scenarios 8-9 they imagined a demand three times and typed the sentence. Healthy individuals were recorded once in a laboratory. Five patients were visited ten times at home and one patient once.",
+  "description": "This dataset contains raw EEG from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. They imagined and performed simple movements or demands, then typed the matching sentence with an eye-tracking keyboard. It comprises 1989 recordings across 221 visits (about 66 hours of EEG) in nine task scenarios. It is an EEG-only BIDS conversion of the EEGET-ALS dataset.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC Flex using saline sensors: 32 channels in the 10-10 system, sampled at 128 Hz. Healthy participants were recorded once in a laboratory. ALS patients were visited at home, five of them ten times and one once. Each visit had nine scenarios. In scenarios 1-7 participants imagined a movement with eyes closed, performed it, repeated this three times, then typed the matching sentence. In scenarios 8-9 they imagined a demand three times and typed the sentence.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "a0ece267e2e196bd2b2690b15dc234058b84568ea683b896af5d1d8be0671099"
+  "source_hash": "988a4db3eae84bc42cdb241cc02d0b02c974f50c8c1ff7f88c1a1ea0ab5f8929"
 }
