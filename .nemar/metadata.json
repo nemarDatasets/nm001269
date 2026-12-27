@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGET-ALS Dataset (Le et al., 2024)",
-  "description": "This dataset provides raw EEG recorded from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. Participants imagined and performed simple movements or communication demands, then typed the matching sentence on an eye-tracking keyboard. It comprises 1,989 EDF recordings across 221 visits (about 66 hours), with nine task scenarios per visit. It is the EEG-only BIDS conversion of the EEGET-ALS source dataset.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors (32 channels, 10-10 system, 128 Hz). Healthy participants were recorded once in a laboratory. Five patients were visited ten times at home and one patient once. In scenarios 1-7 participants imagined a movement with closed eyes and then performed it, three times in alternation, before typing the sentence. In scenarios 8-9 they imagined a demand three times and typed the sentence.",
+  "description": "A raw EEG dataset from 176 participants, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded with a 32-channel Emotiv EPOC Flex at 128 Hz. Participants imagined and performed simple movements or expressed demands, then typed the matching sentence using an eye-tracking keyboard across nine scenarios. The BIDS conversion includes 1,989 EDF recordings over 221 visits (about 66 hours) with event annotations, and covers the EEG component only.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors (32 channels, 10-10 system, 128 Hz). In scenarios 1-7 participants imagined a movement with closed eyes, then performed it, three times in alternation, and finally typed the sentence with an eye-tracking keyboard. In scenarios 8-9 they imagined a demand three times and typed the sentence. Healthy individuals were recorded once in a laboratory. Five patients were visited ten times at home and one patient once.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,7 +76,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.12 GB (1253 files)"
+    "1.86 GB (1991 files)"
   ],
   "formats": [
     ".edf",
@@ -85,5 +85,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "78b0fd44defddc8bcbe7c997e605418a4ba68d23c4496a3d234c8b551133092c"
+  "source_hash": "a0ece267e2e196bd2b2690b15dc234058b84568ea683b896af5d1d8be0671099"
 }
