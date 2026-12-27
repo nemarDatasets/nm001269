@@ -1,6 +1,6 @@
 # EEGET-ALS Dataset (Le et al., 2024)
 
-This EEG-only BIDS conversion includes raw EEG from 176 people, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded while they imagined and performed simple movements or demands and then typed the matching sentence with an eye-tracking keyboard. The 1,989 EDF files cover 221 visits and contain 238,763 seconds (66.32 hours) of EEG.
+This EEG-only BIDS conversion includes raw EEG from 176 people, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded while they imagined and performed simple movements or demands and then typed the matching sentence with an eye-tracking keyboard. The 1,989 recordings (1,989 EDF files) cover 221 visits and contain 238,763 seconds (66.32 hours) of EEG.
 
 ## Source
 
@@ -40,6 +40,17 @@ EEG was recorded with an Emotiv EPOC Flex with saline sensors: 32 channels in th
 The EDF headers give the channel unit as mV, and `channels.tsv` repeats that. The amplitudes appear unusually large for that unit. Check the scale before using absolute amplitudes.
 
 Eight source recordings end before the last annotated phase. The 1,988 event tables retain 21,066 annotations and omit 48 whose onsets fall outside the recorded signals. The one-second recording has no in-range events and therefore has no event table.
+
+## File Organization
+
+The dataset follows the BIDS EEG directory layout (176 participants, 221 sessions, 1,989 recordings):
+
+- `dataset_description.json`: dataset metadata, license (`CC0-1.0`), ethics approval, and source links.
+- `participants.tsv` and `participants.json`: participant group labels (`ALS` / `healthy`).
+- `events.json`: column definitions for recording-level `*_events.tsv` files.
+- `sub-ALS*/ses-time*/eeg/` and `sub-*/ses-time*/eeg/`: raw EEG recordings (`*_eeg.edf`) with matching `*_eeg.json`, `*_channels.tsv`, and (for 1,988 recordings) `*_events.tsv`.
+- `derivatives/neuralreport/`: recording metadata and timeline QC report (`report.html`, `summary.json`).
+- `CHANGES`, `LICENSE`, `README.md`: release history, license text, and documentation.
 
 ## Conversion
 
