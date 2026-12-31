@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEGET-ALS Dataset (Le et al., 2024)",
-  "description": "This dataset contains raw EEG from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. They imagined and performed simple movements or demands, then typed the matching sentence with an eye-tracking keyboard. It comprises 1989 recordings across 221 visits (about 66 hours of EEG) in nine task scenarios. It is an EEG-only BIDS conversion of the EEGET-ALS dataset.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC Flex using saline sensors: 32 channels in the 10-10 system, sampled at 128 Hz. Healthy participants were recorded once in a laboratory. ALS patients were visited at home, five of them ten times and one once. Each visit had nine scenarios. In scenarios 1-7 participants imagined a movement with eyes closed, performed it, repeated this three times, then typed the matching sentence. In scenarios 8-9 they imagined a demand three times and typed the sentence.",
+  "title": "EEGET-ALS Dataset: EEG of six ALS patients and 170 healthy people during motor imagery, movement and eye-tracking typing (Le et al., 2024)",
+  "description": "This dataset contains raw EEG from 176 people, six with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals. They imagined and performed simple movements or demands, then typed the matching sentence with an eye-tracking keyboard. It comprises 1989 recordings across 221 visits (about 66 hours), covering nine scenarios, and is an EEG-only BIDS conversion of the EEGET-ALS source record.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC Flex with saline sensors, using 32 channels in the 10-10 system at 128 Hz and reference electrodes behind the ear. In scenarios 1-7 participants imagined a movement with closed eyes, performed it, repeated this three times in alternation, and then typed the matching sentence with an eye-tracking keyboard. In scenarios 8-9 they imagined a demand three times and typed the sentence. Healthy participants were recorded once in a laboratory. Five patients were visited ten times at home and one patient once.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,16 +31,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
     },
     {
-      "term": "eye tracking"
+      "term": "Motor imagery"
     },
     {
-      "term": "motor imagery"
+      "term": "Eye tracking"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-computer interface"
     },
     {
-      "term": "spelling system"
+      "term": "Spelling system"
     }
   ],
   "related_identifiers": [
@@ -85,5 +85,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "988a4db3eae84bc42cdb241cc02d0b02c974f50c8c1ff7f88c1a1ea0ab5f8929"
+  "source_hash": "0d2b8d4d79d87fd23b92fac1de8e27792fb5a6bf056632285c6fe428f4589df8"
 }
