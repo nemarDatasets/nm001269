@@ -1,4 +1,4 @@
-# EEGET-ALS Dataset (Le et al., 2024)
+# EEGET-ALS Dataset: EEG of six ALS patients and 170 healthy people during motor imagery, movement and eye-tracking typing (Le et al., 2024)
 
 This EEG-only BIDS conversion includes raw EEG from 176 people, six patients with amyotrophic lateral sclerosis (ALS) and 170 healthy individuals, recorded while they imagined and performed simple movements or demands and then typed the matching sentence with an eye-tracking keyboard. The 1989 recordings (1989 EDF files) cover 221 visits and contain 238,763 seconds (66.32 hours) of EEG.
 

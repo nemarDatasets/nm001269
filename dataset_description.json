@@ -1,5 +1,5 @@
 {
-  "Name": "EEGET-ALS Dataset (Le et al., 2024)",
+  "Name": "EEGET-ALS Dataset: EEG of six ALS patients and 170 healthy people during motor imagery, movement and eye-tracking typing (Le et al., 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -26,5 +26,5 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

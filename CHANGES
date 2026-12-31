@@ -1,3 +1,6 @@
+1.0.3	2026-12-30
+	- Name and README title: added a description of the recordings to the title of the source. No recording, channel or event file changed.
+
 1.0.2	2026-12-26
 	- Link the paper’s Figshare collection to the EEG source, distinguish reference electrodes from EEG channels and clarify the physical task markers in README.md and events.json.
 
